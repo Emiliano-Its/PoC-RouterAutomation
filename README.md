@@ -93,7 +93,7 @@ El reporte se genera en el directorio actual como `reporte_HHMM.xlsx`.
 
 ---
 
-## 🛠️ Stack tecnológico
+## 🛠️ Tecnologias Utilizadas
 
 - **Cisco Packet Tracer** — Simulación de red
 - **Python 3.x** — Lenguaje principal
